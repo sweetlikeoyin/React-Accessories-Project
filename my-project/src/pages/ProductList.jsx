@@ -1,14 +1,14 @@
 import { Link } from "react-router";
 import opened from "../assets/opened case.webp";
 import comfort from "../assets/Comfort Headphone.webp";
-import smartphone from "../assets/samsung galaxy.webp";
-import garmin from "../assets/wristwatch.webp";
+import smartphone from "../assets/Samsung Galaxy.webp";
+import garmin from "../assets/Wristwatch.webp";
 import playstation from "../assets/header_playstation_image.webp";
-import camera from "../assets/canon camera.webp";
+import camera from "../assets/Canon Camera.webp";
 import macbook from "../assets/header_macbook_image.webp";
-import sony from "../assets/sony earpod.webp";
+import sony from "../assets/Sony Earpod.webp";
 import projector from "../assets/projector.webp";
-import laptop from "../assets/laptop.webp";
+import laptop from "../assets/Laptop.webp";
 
 export function ProductList() {
   return (
