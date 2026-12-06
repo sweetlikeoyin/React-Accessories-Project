@@ -187,7 +187,7 @@ export function HomePage() {
               Popular Products
             </h2>
 
-            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-[repeat(5,180px)] gap-8 mt-10 ml-8 mr-5 lg:ml-75">
+            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-[repeat(5,180px)] gap-8 mt-10 ml-2.5 mr-5 lg:ml-75">
               {Products.map((product) => (
                 <div key={product.id} className="w-full min-w-0">
                   <div className="w-44 h-44  bg-[#ece9f2] rounded-md relative">
