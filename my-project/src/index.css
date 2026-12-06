@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@keyframes slider {
+  0%,
+  25% {
+    transform: translateX(0);
+  }
+  33%,
+  58% {
+    transform: translateX(-100%);
+  }
+  66%,
+  91% {
+    transform: translateX(-200%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.animate-slider {
+  animation: slider 12s ease-in-out infinite;
+}
+
+html {
+  scrollbar-width: none;
+}
+
+html::-webkit-scrollbar {
+  display: none;
+}
